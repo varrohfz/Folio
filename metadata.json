@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Clean editorial light-mode productivity workspace for structured tasks, project notes, and focus sessions with AI-assisted triage, document analysis, semantic search, and live translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
